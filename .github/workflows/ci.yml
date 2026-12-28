@@ -76,7 +76,7 @@ jobs:
         with:
           name: site
           path: lhci${{ env.BASE_PATH }}
-      - uses: treosh/lighthouse-ci-action@v12
+      - uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: ./lighthouserc.json
           uploadArtifacts: true
